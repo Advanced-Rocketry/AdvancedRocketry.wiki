@@ -1,0 +1,1 @@
+Welcome to the AdvancedRocketry wiki! This mod adds many different things to make realistic rockets in Minecraft! The possibilities are endless (if you have a great computer) and this wiki will tell you how!
