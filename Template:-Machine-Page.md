@@ -1,6 +1,3 @@
-# Template: Single Block Machine Page #
----
-
 ## Summary:  
 This is a basic template for formatting a wiki page for any of the machines from Advanced Rocketry. The page title should be the name of machine, and a basic description of the machine goes here.
 
