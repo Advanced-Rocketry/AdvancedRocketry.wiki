@@ -1,1 +1,0 @@
-This is a link to all item pages
