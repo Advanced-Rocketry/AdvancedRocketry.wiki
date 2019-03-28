@@ -47,12 +47,3 @@ To complete your quest for intergalactic exploration, you will need many complic
 Back To
 
 [Home](https://github.com/zmaster587/AdvancedRocketry/wiki)
-
-
-
-
-
-Back To
-
-[Home](https://github.com/zmaster587/AdvancedRocketry/wiki)
-
