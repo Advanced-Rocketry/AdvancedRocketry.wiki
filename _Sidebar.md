@@ -1,4 +1,4 @@
-*[HOME](https://github.com/zmaster587/AdvancedRocketry/wiki)
+* [HOME](https://github.com/zmaster587/AdvancedRocketry/wiki)
 
 * [Guides](https://github.com/zmaster587/AdvancedRocketry/wiki/Guides)
     * [Infrastructure](https://github.com/zmaster587/AdvancedRocketry/wiki/Infrastructure)
