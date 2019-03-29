@@ -1,9 +1,54 @@
-Items
+You are going to need a lot of gadgets and gizmos to get everything in sync and working properly.  
 
-Space Suit
+*_Usable Items_*
+* [Basic Laser Gun](https://github.com/zmaster587/AdvancedRocketry/wiki/Basic-Laser-Gun)
+* [Biome Changer](https://github.com/zmaster587/AdvancedRocketry/wiki/Biome-Changer)
+* [Data Storage Unit](https://github.com/zmaster587/AdvancedRocketry/wiki/Data-Storage-Unit)
+* [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector)
+* [Id Chips](https://github.com/zmaster587/AdvancedRocketry/wiki/Id-Chips)
+* [Jack Hammer](https://github.com/zmaster587/AdvancedRocketry/wiki/Jack-Hammer)
+* [Linker](https://github.com/zmaster587/AdvancedRocketry/wiki/Linker)
+* [Ore Scanner](https://github.com/zmaster587/AdvancedRocketry/wiki/Ore-Scanner)
+* [Pressure Tank](https://github.com/zmaster587/AdvancedRocketry/wiki/Pressure-Tank)
+* [Satellite](https://github.com/zmaster587/AdvancedRocketry/wiki/Satellite)
+* [Seal Detector](https://github.com/zmaster587/AdvancedRocketry/wiki/Seal-Detector)
+* [Space Suit](https://github.com/zmaster587/AdvancedRocketry/wiki/Space-Suit)
+* [Space Station Container](https://github.com/zmaster587/AdvancedRocketry/wiki/Space-Station-Container)
+* [Tanks](https://github.com/zmaster587/AdvancedRocketry/wiki/Tanks)
+* [Thermite Torch](https://github.com/zmaster587/AdvancedRocketry/wiki/Thermite-Torch)
 
-Lens
+*_Upgrade or Accessory Items_*
+* [Dilithium Crystal](https://github.com/zmaster587/AdvancedRocketry/wiki/Dilithium-Crystal)
+* [Optical Sensor](https://github.com/zmaster587/AdvancedRocketry/wiki/Optical-Sensor)
+* [Composition Sensor](https://github.com/zmaster587/AdvancedRocketry/wiki/Composition-Sensor)
+* [Mass Detector](https://github.com/zmaster587/AdvancedRocketry/wiki/Mass-Detector)
+* [Microwave Transmitter](https://github.com/zmaster587/AdvancedRocketry/wiki/Microwave-Transmitter)
+* [Ore Mapper](https://github.com/zmaster587/AdvancedRocketry/wiki/Ore-Mapper)
+* [Biome Changer](https://github.com/zmaster587/AdvancedRocketry/wiki/Biome-Changer)
+* [Jet Pack](https://github.com/zmaster587/AdvancedRocketry/wiki/Jet-Pack)
+* [Hover Upgrade](https://github.com/zmaster587/AdvancedRocketry/wiki/Hover-Upgrade)
+* [Flight Speed Control Upgrade](https://github.com/zmaster587/AdvancedRocketry/wiki/Flight-Speed-Control-Upgrade)
+* [Bionic Leg Upgrade](https://github.com/zmaster587/AdvancedRocketry/wiki/Bionic-Leg-Upgrade)
+* [Landing Boots](https://github.com/zmaster587/AdvancedRocketry/wiki/Landing-Boots)
+* [Fog Visor](https://github.com/zmaster587/AdvancedRocketry/wiki/Fog-Visor)
+* [Atmosphere Analyzer](https://github.com/zmaster587/AdvancedRocketry/wiki/Atmosphere-Analyzer)
+* [Beacon Finder](https://github.com/zmaster587/AdvancedRocketry/wiki/Beacon-Finder)
 
-Satellite
+*_Crafting Items_*
+* [Dusts](https://github.com/zmaster587/AdvancedRocketry/wiki/Dusts)
+* [Ingots](https://github.com/zmaster587/AdvancedRocketry/wiki/Ingots)
+* [Gears](https://github.com/zmaster587/AdvancedRocketry/wiki/Gears)
+* [Rods](https://github.com/zmaster587/AdvancedRocketry/wiki/Rods)
+* [Plates and Sheets](https://github.com/zmaster587/AdvancedRocketry/wiki/Plates-and-Sheets)
+* [Circuits](https://github.com/zmaster587/AdvancedRocketry/wiki/Circuits)
+* [Thermite](https://github.com/zmaster587/AdvancedRocketry/wiki/Thermite)
+* [Battery](https://github.com/zmaster587/AdvancedRocketry/wiki/Battery)
+* [Motors](https://github.com/zmaster587/AdvancedRocketry/wiki/Motors)
+* [Iron Saw Blade](https://github.com/zmaster587/AdvancedRocketry/wiki/Iron-Saw-Blade)
+* [Saw Blade Assembly](https://github.com/zmaster587/AdvancedRocketry/wiki/Saw-Blade-Assembly)
+* [Small Solar Panel](https://github.com/zmaster587/AdvancedRocketry/wiki/Small-Solar-Panel)
+* [Large Solar Panel](https://github.com/zmaster587/AdvancedRocketry/wiki/Large-Solar-Panel)
+* [User Interface](https://github.com/zmaster587/AdvancedRocketry/wiki/User-Interface)
 
 [Home](https://github.com/zmaster587/AdvancedRocketry/wiki)
+
