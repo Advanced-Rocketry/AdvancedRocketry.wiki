@@ -1,4 +1,4 @@
-Every pilot needs a co-pilot and a good crew. These blocks don't do much alone, but are used in creating the multi-block structures such as rockets, stations and machines.
+[![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/favicon.ico "Home")](https://github.com/zmaster587/AdvancedRocketry/wiki) | Every pilot needs a co-pilot and a good crew. These blocks don't do much alone, but are used in creating the multi-block structures such as rockets, stations and machines.
 
 *_Infrastructure Blocks_*
 
