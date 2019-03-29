@@ -3,6 +3,6 @@ Your goal to journey among the stars will not be an easy one. There is much you 
 To reach distant planets, you will need to work through four phases:
 
 * [Infrastructure](https://github.com/zmaster587/AdvancedRocketry/wiki/Infrastructure)
-* [Research](https://github.com/zmaster587/AdvancedRocketry/wiki/Research)
-* [Misson Control](https://github.com/zmaster587/AdvancedRocketry/wiki/Mission-Control)
+* [Rockets](https://github.com/zmaster587/AdvancedRocketry/wiki/Mission-Control)
+* [Mission Control](https://github.com/zmaster587/AdvancedRocketry/wiki/Research)
 * [Intergalactic Travel](https://github.com/zmaster587/AdvancedRocketry/wiki/Intergalactic-Travel)
