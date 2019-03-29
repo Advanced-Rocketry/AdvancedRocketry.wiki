@@ -2,7 +2,7 @@ The Observatory is a large multiblock structure that is capable of peering out i
 
 ![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/observatory_demo.jpg "Observatory") 
 
-In order for the Observatory to function, the structure must have at least one data bus with at least 100 distance data. You can include more data buses, either one for each of the three data types or just for increased storage of one data type. See [Mission Control](https://github.com/zmaster587/AdvancedRocketry/wiki/Research) for more information on obtaining and handling data. 
+In order for the Observatory to function, the structure must have at least one [Data Bus](https://github.com/zmaster587/AdvancedRocketry/wiki/Data-Bus) with at least 100 distance data. You can include more data buses, either one for each of the three data types or just for increased storage of one data type. See [Mission Control](https://github.com/zmaster587/AdvancedRocketry/wiki/Research) for more information on obtaining and handling data. 
 
 The Observatory also has a maximum observable distance which is a hard requirement for detecting different kinds of asteroids. Higher tier [Motors](https://github.com/zmaster587/AdvancedRocketry/wiki/Motors) and exchanging the glass for [Lens](https://github.com/zmaster587/AdvancedRocketry/wiki/Lens) blocks during construction increases the maximum observable distance allowing you to find more and rarer asteriods.
 
