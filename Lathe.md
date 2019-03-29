@@ -5,7 +5,7 @@
     </tr>
 </table>
 <hr>
-<table>
+<table style="border:none">
     <tr>
         <td> Right-clicking the Lathe machine block will bring up the GUI information screen.<br>1: Power Gauge<br>2: Progress Gauge<br>3: Machine Details - this shows the effect of <a href=https://github.com/zmaster587/AdvancedRocketry/wiki/Coils>Coils</a> and <a href=https://github.com/zmaster587/AdvancedRocketry/wiki/Motors>Motors</a><br>4: Power Switch - must be turned on for machine to work.  </td>
         <td width=256px height=auto> <img src=http://jelaw21.github.io/Resources/AdvancedRocketry/lathe_gui.png alt="Lathe GUI") </td>
