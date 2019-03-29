@@ -1,4 +1,4 @@
-The Electrolyser is a multi-block construction which breaks down water into Hydrogen and Oxygen.Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the Electrolyser machine block. 
+The Electrolyser is a multi-block construction which breaks down water into Hydrogen and Oxygen. Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the Electrolyser machine block. 
 
 ![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/electrolyser.png "Electrolyser")
 
