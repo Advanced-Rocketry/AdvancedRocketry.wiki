@@ -1,5 +1,13 @@
-** DESCRIPTION **
+![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/observatory_demo.jpg "Observatory") 
 
-** IMAGE **
+The Observatory is a large multiblock structure that is capable of peering out into the cosmos and pinpoint distant asteroid that may contain valuble materials. Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the observatory block.<br>In order for the Obervatory to function, the structure must have at least one data bus with at least 100 distance data. See [Mission Control](https://github.com/zmaster587/AdvancedRocketry/wiki/Research) for more information on obtaining and handling data. The Observatory must also be in a dark place with a clear view of the sky.
 
-** ADDITIONAL INFORMATION **
+The Obervatory also has a maximum observable distance which is a hard requirement for detecting different kinds of asteroids. Higher tier motors and exchanging the glass for lens blocks during construction increases the maximum observable distance allowing you to find more and rarer asteriods.
+
+|The first tab contains information about the structure such as amount of data stored in the machine, the observable distance, and amount of power stored. The data indicators only appear if there's a data bus with that particular data type built into the structure.<br>The power bar is on the far left and the on/off switch is on the top right. The observable distance range is displayed on the bottom. | ![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/observatory_gui.png | width=256 "Observatory Tab")  | 
+|--|--|
+
+| ![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/observatory_gui2.png "Asteroid Tab")  |The second tab contains information about asteroid searches. When first opened the Asteroids and Composition areas may be empty. Clicking the scan button will initiate a scan for asteroids but will consume 100 distance data to do so. Once a scan is complete the Asteroids panel will populate with observed asteroids.<br>Clicking on an Asteroid will bring up information about the selected asteroid in the Composition Panel. The Composition Panel shows estimates of how much and what kind of ore is in the selected asteroid. Having Composition and Mass data in the observatory (up to 2000 each) will increase the accuracy of the readings.<br>To program an asteroid chip with the location of the selected asteroid, put an unprogrammed asteroid chip into the slot with the chip icon, then once you have the desired asteroid selected, click on the gears between the two slots. Programming the chip will use all the composition and mass data in the Observatory as well as 500RF of energy.  | 
+|--|--|
+
+Definately make it a point to catch this thing at nightfall and watch the telescope extend!
