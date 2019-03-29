@@ -34,5 +34,3 @@
 * [Station Light](https://github.com/zmaster587/AdvancedRocketry/wiki/Station-Light)
 * [ALtitude Controller](https://github.com/zmaster587/AdvancedRocketry/wiki/Altitude-Controller)
 * [Holographic Planet Selector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holographic-Planet-Selector)
-
-[![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/favicon.ico "Home")](https://github.com/zmaster587/AdvancedRocketry/wiki)
