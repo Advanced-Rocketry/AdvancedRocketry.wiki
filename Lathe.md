@@ -1,4 +1,4 @@
-![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/lathe_small.png "Lathe") 
+![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/lathe.png "Lathe") 
 
 The lathe is a multi-block construction which allows for faster and cheaper construction of rods. Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the lathe machine block.
 
