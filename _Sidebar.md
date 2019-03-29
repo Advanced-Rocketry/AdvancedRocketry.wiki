@@ -6,6 +6,8 @@
 
 * [Items](https://github.com/zmaster587/AdvancedRocketry/wiki/Items)
 
+* [Blocks](https://github.com/zmaster587/AdvancedRocketry/wiki/Blocks)
+
 * [Machines](https://github.com/zmaster587/AdvancedRocketry/wiki/Machines)
 
 * [World Gen](https://github.com/zmaster587/AdvancedRocketry/wiki/World-Gen)
