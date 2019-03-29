@@ -1,3 +1,5 @@
+*[HOME](https://github.com/zmaster587/AdvancedRocketry/wiki)
+
 * [Guides](https://github.com/zmaster587/AdvancedRocketry/wiki/Guides)
     * [Infrastructure](https://github.com/zmaster587/AdvancedRocketry/wiki/Infrastructure)
     * [Rockets](https://github.com/zmaster587/AdvancedRocketry/wiki/Mission-Control)
