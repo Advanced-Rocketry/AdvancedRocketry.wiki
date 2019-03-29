@@ -1,8 +1,8 @@
-![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/electrolyser.png "Electrolyser") 
+The Electrolyser is a multi-block construction which breaks down water into Hydrogen and Oxygen.Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the Electrolyser machine block. 
 
-The crystallizer is a multi-block construction which allows for creation of dilithium crystals and silicon boule. Use the [Holo-Projector](https://github.com/zmaster587/AdvancedRocketry/wiki/Holo-Projector) to complete the structure, then right click the crystallizer machine block.
+![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/electrolyser.png "Electrolyser")
 
 |Right-clicking the Lathe machine block will bring up the GUI information screen.<br><br>1: Power Gauge<br>2: Progress Gauge<br>3: Machine Details - this shows the effect of [Coils](https://github.com/zmaster587/AdvancedRocketry/wiki/Coils) and [Motors](https://github.com/zmaster587/AdvancedRocketry/wiki/Motors)<br>4: Power Switch - must be turned on for machine to work.  | ![alt text](http://jelaw21.github.io/Resources/AdvancedRocketry/electrolyser_gui.png "electrolyser GUI")  | 
 |:--|--|
 
-Items are inserted via the input hatch and the goodss can be retrieved from the output hatch. The machine works very quickly. 
+ Water is pumped into the input fluid hatch via water buckets or other fluid transport methods from other mods.   
