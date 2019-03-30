@@ -7,4 +7,5 @@ The Guidance Computer is responsible for determining the trajectory of a rocket 
         <td width=40%><img src=http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/guidanceComputer_gui.png alt="GUIDANCE COMPUTER" title="GUIDANCE COMPUTER"></td>
     </tr>
 </table>
+
 If multiple guidance computers were built into one rocket, one would override the other, however it is impossible to know which one wins out before you arrive at your destination. 
