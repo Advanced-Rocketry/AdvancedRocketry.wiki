@@ -1,4 +1,4 @@
-The Fueling Station is a block that pumps fuel stored in its internal tank into a [Linked](https://github.com/zmaster587/AdvancedRocketry/wiki/Linker) rocket consuming 1 RF/t.
+The Fueling Station is a block that pumps fuel stored in its internal tank into a [Linked](https://github.com/zmaster587/AdvancedRocketry/wiki/Linker) rocket consuming 1 RF/t. The fuel station must be within 13 blocks from the rocket for the Linker to create a successful link.
 
 ![alt text](http://arwiki.dmodoomsirius.me/AdvancedRocketry/img/fuellingStation_demo.jpg "Fueling Station")
 
